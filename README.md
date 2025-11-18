@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # End-to-end-Source-Code-Analysis-Generative-AI
 
 # How to run?
@@ -51,3 +52,6 @@ open up localhost:
 - GPT 3
 - ChoromaDB
 
+=======
+# Source-Code_analyzer
+>>>>>>> 09c7eb921bc1e5d2884b10c418d9c3e5ce5cd639
